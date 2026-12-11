@@ -42,8 +42,8 @@ setup(
     setup_requires=["numpy<2.0"],
     install_requires=[
         "numpy<2.0",
-        "torch==2.2.2",
-        "transformers==4.41.2",
+        "torch==2.13.0",
+        "transformers==5.10.1",
         "tabulate",
         "matplotlib",
     ],
